@@ -3,7 +3,6 @@ class Intake:
         self.has_piece = False
         self.output = 0.0
 
-
     def update(self, request, enabled, detected):
         self.has_piece = detected
         if not enabled:
